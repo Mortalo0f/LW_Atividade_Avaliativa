@@ -2,332 +2,198 @@
 <html>
 <head>
     <title>TechFix Informatica</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #0f172a;
-            color: #e5e7eb;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 20px;
-        }
-
-        .header {
-            background: linear-gradient(90deg, #020617, #0f172a);
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom: 2px solid #d4af37;
-        }
-
-        .header h1 {
-            font-size: 36px;
-            color: #d4af37;
-            letter-spacing: 2px;
-        }
-
-        .header p {
-            margin-top: 10px;
-            color: #cbd5f5;
-        }
-
-        .menu {
-            background-color: #020617;
-            text-align: center;
-            padding: 15px;
-        }
-
-        .menu a {
-            color: #e5e7eb;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-            position: relative;
-            transition: 0.3s;
-        }
-
-        .menu a:hover {
-            color: #d4af37;
-        }
-
-        .menu a::after {
-            content: "";
-            position: absolute;
-            width: 0;
-            height: 2px;
-            background: #d4af37;
-            left: 0;
-            bottom: -5px;
-            transition: 0.3s;
-        }
-
-        .menu a:hover::after {
-            width: 100%;
-        }
-
-        .card {
-            background-color: #111827;
-            margin: 20px 0;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 0 15px rgba(0,0,0,0.4);
-
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease;
-        }
-
-        .card.show {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .card:hover {
-            transform: translateY(-8px) scale(1.02);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-        }
-
-        h2 {
-            color: #d4af37;
-            margin-bottom: 15px;
-        }
-
-        p {
-            line-height: 1.6;
-        }
-
-        img {
-            display: block;
-            margin: auto;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        table td {
-            padding: 12px;
-            text-align: center;
-        }
-
-        table tr:first-child {
-            background-color: #d4af37;
-            color: black;
-            font-weight: bold;
-        }
-
-        table tr:nth-child(even) {
-            background-color: #1f2937;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        form input, form select, form textarea {
-            width: 100%;
-            padding: 10px;
-            margin-top: 8px;
-            margin-bottom: 15px;
-            border: none;
-            border-radius: 6px;
-            background-color: #1f2937;
-            color: white;
-        }
-
-        input[type="submit"] {
-            background-color: #d4af37;
-            color: black;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        input[type="submit"]:hover {
-            background-color: #b8962e;
-            transform: scale(1.05);
-        }
-
-        .footer {
-            background-color: #020617;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-            border-top: 1px solid #d4af37;
-        }
-
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 28px;
-            }
-
-            .menu a {
-                display: block;
-                margin: 10px 0;
-            }
-        }
-    </style>
 </head>
 
-<body>
+<body bgcolor="#0f172a" text="#e5e7eb">
 
-    <div class="header">
-        <h1>TECHFIX INFORMÁTICA</h1>
-        <p>Assistência técnica, vendas, manutenção, computadores e muito mais</p>
-    </div>
+<center>
 
-    <div class="menu">
-        <a href="#inicio">INÍCIO</a>
-        <a href="#servicos">SERVIçOS</a>
-        <a href="#promocoes">PROMOÇÕES</a>
-        <a href="#contato">CONTATO</a>
-    </div>
+    <!-- HEADER -->
+    <table width="100%" bgcolor="#020617">
+        <tr>
+            <td align="center">
+                <font size="7" color="#d4af37"><b>TECHFIX INFORMÁTICA</b></font>
+                <br>
+                <font size="3">
+                    Assistência técnica, vendas, manutenção, computadores e muito mais
+                </font>
+                <br><br>
+            </td>
+        </tr>
+    </table>
 
-    <div class="container">
+    <!-- MENU -->
+    <table width="100%" bgcolor="#020617">
+        <tr>
+            <td align="center">
+                <a href="#inicio"><font color="#e5e7eb">INÍCIO</font></a> |
+                <a href="#servicos"><font color="#e5e7eb">SERVIÇOS</font></a> |
+                <a href="#promocoes"><font color="#e5e7eb">PROMOÇÕES</font></a> |
+                <a href="#contato"><font color="#e5e7eb">CONTATO</font></a>
+            </td>
+        </tr>
+    </table>
 
-        <div class="card" id="inicio"> <!-- dps tem q botar card aq --> 
-            <img src="TEchFIx_Logo.png" width="150">
+    <br>
 
-            <h2>Bem-vindo ao nosso site</h2>
+    <!-- INICIO -->
+    <table width="80%" align="center" bgcolor="#111827" cellpadding="15">
+        <tr>
+            <td align="center">
+                <a name="inicio"></a>
 
-            <p>
+                <img src="TEchFIx_Logo.png" width="150">
+                <br><br>
+
+                <font size="5" color="#d4af37"><b>Bem-vindo ao nosso site</b></font>
+                <br><br>
+
                 Somos uma empresa que trabalha com conserto de computadores, notebooks, impressoras,
                 formatação, instalação de programas, limpeza de maquina, montagem de pc gamer,
                 venda de acessórios e suporte.
-            </p>
+                <br><br>
 
-            <p>
                 Nosso compromisso e qualidade e também o melhor preço da cidade com rapidez,
                 eficiência e confiança.
-            </p>
-        </div>
+            </td>
+        </tr>
+    </table>
 
-        <div class="card" id="promocoes"> <!-- dps tem q botar card aq -->
-            <h2>PROMOÇÕES</h2>
+    <br>
 
-            <table>
-                <tr>
-                    <td>Produto</td>
-                    <td>Preço</td>
-                    <td>Descrição</td>
-                </tr>
-                <tr>
-                    <td>Mouse Gamer</td>
-                    <td>50,00</td>
-                    <td>Mouse com luz colorida</td>
-                </tr>
-                <tr>
-                    <td>Teclado</td>
-                    <td>80,00</td>
-                    <td>Teclado usb promocional</td>
-                </tr>
-                <tr>
-                    <td>Formatação</td>
-                    <td>120,00</td>
-                    <td>Inclui instalação basica</td>
-                </tr>
-            </table>
-        </div>
+    <!-- PROMOCOES -->
+    <table width="80%" align="center" bgcolor="#111827" cellpadding="15">
+        <tr>
+            <td align="center">
+                <a name="promocoes"></a>
 
-        <div class="card" id="servicos"> <!-- dps tem q botar card aq -->
-            <h2>SERVICOS</h2>
-            <ul>
-                <li>Conserto de computador</li>
-                <li>Conserto de notebook</li>
-                <li>Troca de tela</li>
-                <li>Remoção de virus</li>
-                <li>Montagem de pc</li>
-                <li>Instalação de windows</li>
-                <li>Backup</li>
-                <li>Limpeza</li>
-            </ul>
-        </div>
+                <font size="5" color="#d4af37"><b>PROMOÇÕES</b></font>
+                <br><br>
 
-        <div class="card">
-            <h2>Sobre a empresa</h2> <!-- dps tem q botar card aq -->
-            <p>
+                <table width="100%" border="1" cellpadding="8">
+                    <tr bgcolor="#d4af37">
+                        <td><b>Produto</b></td>
+                        <td><b>Preço</b></td>
+                        <td><b>Descrição</b></td>
+                    </tr>
+                    <tr>
+                        <td>Mouse Gamer</td>
+                        <td>50,00</td>
+                        <td>Mouse com luz colorida</td>
+                    </tr>
+                    <tr>
+                        <td>Teclado</td>
+                        <td>80,00</td>
+                        <td>Teclado usb promocional</td>
+                    </tr>
+                    <tr>
+                        <td>Formatação</td>
+                        <td>120,00</td>
+                        <td>Inclui instalação básica</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- SERVICOS -->
+    <table width="80%" align="center" bgcolor="#111827" cellpadding="15">
+        <tr>
+            <td align="center">
+                <a name="servicos"></a>
+
+                <font size="5" color="#d4af37"><b>SERVIÇOS</b></font>
+                <br><br>
+
+                • Conserto de computador<br>
+                • Conserto de notebook<br>
+                • Troca de tela<br>
+                • Remoção de vírus<br>
+                • Montagem de PC<br>
+                • Instalação de Windows<br>
+                • Backup<br>
+                • Limpeza
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- SOBRE -->
+    <table width="80%" align="center" bgcolor="#111827" cellpadding="15">
+        <tr>
+            <td align="center">
+                <font size="5" color="#d4af37"><b>Sobre a empresa</b></font>
+                <br><br>
+
                 A TechFix começou em 2015 e atende clientes com diversos serviços e produtos.
                 Temos técnicos preparados e atendemos empresas e residências.
-            </p>
+                <br><br>
 
-            <p>
-                <strong>Horário:</strong><br>
-                Segunda a sexta 08:00 ás 18:00<br>
-                Sabádo 08:00 ás 12:00
-            </p>
-        </div>
+                <b>Horário:</b><br>
+                Segunda a sexta 08:00 às 18:00<br>
+                Sábado 08:00 às 12:00
+            </td>
+        </tr>
+    </table>
 
-        <div class="card" id="contato">
-            <h2>FALE COM A GENTE</h2> <!-- dps tem q botar card aq --> 
+    <br>
 
-            <form>
-                Nome:
-                <input type="text">
+    <!-- CONTATO -->
+    <table width="80%" align="center" bgcolor="#111827" cellpadding="15">
+        <tr>
+            <td align="center">
+                <a name="contato"></a>
 
-                E-mail:
-                <input type="text">
+                <font size="5" color="#d4af37"><b>FALE COM A GENTE</b></font>
+                <br><br>
 
-                Telefone:
-                <input type="text">
+                <form>
+                    Nome:<br>
+                    <input type="text" size="50"><br><br>
 
-                Assunto:
-                <select>
-                    <option>Duvida</option>
-                    <option>Orcamento</option>
-                    <option>Reclamacao</option>
-                    <option>Outro</option>
-                </select>
+                    E-mail:<br>
+                    <input type="text" size="50"><br><br>
 
-                Mensagem:
-                <textarea></textarea>
+                    Telefone:<br>
+                    <input type="text" size="50"><br><br>
 
-                <input type="submit" value="Enviar">
-            </form>
-        </div>
+                    Assunto:<br>
+                    <select>
+                        <option>Duvida</option>
+                        <option>Orcamento</option>
+                        <option>Reclamacao</option>
+                        <option>Outro</option>
+                    </select>
+                    <br><br>
 
-    </div>
+                    Mensagem:<br>
+                    <textarea rows="5" cols="50"></textarea>
+                    <br><br>
 
-    <div class="footer">
-        TechFix Informática - Todos os direitos reservados - 2026
-    </div>
+                    <input type="submit" value="Enviar">
+                </form>
+            </td>
+        </tr>
+    </table>
 
-    <!-- eu acho q ta errado mas ta funcionando *arrumar dps* -->
-    <script> 
-        const cards = document.querySelectorAll('.card');
+    <br>
 
-        function mostrarCards() {
-            const trigger = window.innerHeight * 0.85; 
+    <!-- FOOTER -->
+    <table width="100%" bgcolor="#020617">
+        <tr>
+            <td align="center">
+                <font color="#d4af37">
+                    TechFix Informática - Todos os direitos reservados - 2026
+                </font>
+                <br><br>
+            </td>
+        </tr>
+    </table>
 
-            cards.forEach(card => {
-                const top = card.getBoundingClientRect().top; 
-
-                if (top < trigger) {
-                    card.classList.add('show');
-                }
-            });
-        }
-
-        window.addEventListener('scroll', mostrarCards);
-        window.addEventListener('load', mostrarCards);
-    </script>
+</center>
 
 </body>
 </html>
